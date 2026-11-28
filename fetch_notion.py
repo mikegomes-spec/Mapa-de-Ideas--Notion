@@ -12,7 +12,7 @@ HEADERS = {
 }
 
 def fetch_all_pages():
-    url = f"https://notion.com{DATABASE_ID}/query"
+    url = f"https://api.notion.com/v/databases/{DATABASE_UNDER_CORE_ID}/query"
     pages = []
     has_more = True
     next_cursor = None
